@@ -174,11 +174,3 @@ npm test
 # Build backend TypeScript & frontend Vite bundle
 npm run build
 ```
-
----
-
-## Deployment Guide
-
-- **Database (MongoDB Atlas):** Provision a cluster, whitelist Render outbound IPs, and set `MONGODB_URI` with `USE_IN_MEMORY_DB=false`.
-- **Backend (Render):** Deploy `/backend` as a Web Service (`npm install && npm run build`, start `npm start`) with `PORT`, `MONGODB_URI`, `JWT_SECRET`, `FRONTEND_URL`, and optional `GEMINI_API_KEY`.
-- **Frontend (Vercel):** Deploy `/frontend` (Vite preset, `npm run build`, output `dist`) with `VITE_API_URL` and `VITE_SOCKET_URL`.
